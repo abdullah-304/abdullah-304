@@ -39,6 +39,8 @@ Conducted AI/ML research and development in Urdu ASR, VAD, overlap detection, an
 <tr><td>⚪ <b>2023 — Present</b></td><td><b>Personal & Open Source</b><br/>End-to-end AI apps, documented pipelines, reproduced published baselines</td></tr>
 </table>
 
+<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
+
 ## 🎓 Education
 
 🎓 **BS Artificial Intelligence** — HITEC University, Taxila · *Expected June 2027*
@@ -50,93 +52,6 @@ My academic journey is driven by a passion for understanding how artificial inte
 Throughout my studies, I have focused on applying theoretical concepts to real-world challenges by developing AI-powered applications in areas such as object detection, face recognition, image classification, speech recognition, language translation, healthcare prediction, and satellite image analysis. These projects have allowed me to gain hands-on experience with modern AI frameworks, deep learning architectures, and industry-standard development practices.
 
 `Machine Learning` `Deep Learning` `Computer Vision` `NLP` `Data Structures` `Algorithms` `Database Systems` `Software Engineering` `Probability & Statistics` `Linear Algebra` `Calculus`
-
-<img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
-
-## 🚀 Featured Projects
-
-<table>
-<tr>
-<td width="50%">
-
-### 🎥 [Face Recognition Attendance System](https://github.com/abdullah-304/Facial-Recognition-Attendance-Management-System-Using-Arcface)
-Real-time attendance via ArcFace embeddings — auditable, CSV-exportable, unknown-person detection.
-
-`Python` `OpenCV` `InsightFace` `Flask`
-
-[🔗 Live Demo](https://attendance-management-system-silk-six.vercel.app/)
-
-</td>
-<td width="50%">
-
-### 🟢 [Real-Time Object Detection](https://github.com/abdullah-304/RealTime-Object-Detection)
-YOLO detection across image, video and webcam with live confidence scoring.
-
-`YOLO` `PyTorch` `OpenCV` `Streamlit`
-
-[🔗 Live Demo](https://realtime-object-detection-pi.vercel.app/)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🖐️ [Gesture Controlled Virtual Mouse](https://github.com/abdullah-304/Gesture-Controlled-Virtual-Mouse)
-Touchless cursor control — click, scroll, drag — from hand landmarks alone.
-
-`MediaPipe` `OpenCV` `PyAutoGUI`
-
-[🔗 Live Demo](https://gesture-controlled-mouse.vercel.app/)
-
-</td>
-<td width="50%">
-
-### ❤️ [Heart Disease Predictor](https://github.com/abdullah-304/Heart-Disease-Prediction-App)
-Calibrated clinical risk scoring you can interrogate, not just trust blindly.
-
-`Random Forest` `Scikit-learn` `Streamlit`
-
-[🔗 Live Demo](https://heart-disease-prediction-app-one.vercel.app/)
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🌍 [AI Language Translator](https://github.com/abdullah-304/AI-Language-Translator)
-Transformer-based multilingual translation with speech support.
-
-`Transformers` `Python` `Streamlit` `NLP`
-
-</td>
-<td width="50%">
-
-### 🛰️ [EuroSAT Land Cover Classification](https://github.com/abdullah-304/EuroSAT-Land-Cover-Classification)
-Satellite imagery → interpretable land-cover labels with Grad-CAM explainability.
-
-`PyTorch` `CNN` `ResNet` `EfficientNet`
-
-</td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🛡️ [Malware Detection Using KNN](https://github.com/abdullah-304/Fast-Reliable-Malware-Detection-Using-KNN-Algorithm)
-Fast binary triage from static features via tuned K-Nearest Neighbors.
-
-`Scikit-learn` `KNN` `Pandas`
-
-</td>
-<td width="50%">
-
-### 📌 More on the way
-Actively shipping — check the portfolio for full write-ups: problem, dataset, architecture, training methodology & metrics.
-
-[🌐 View Portfolio](https://abdullahhportfolio.lovable.app)
-
-</td>
-</tr>
-</table>
 
 <img src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" width="100%">
 
