@@ -11,7 +11,7 @@
 [![Portfolio](https://img.shields.io/badge/🌐_Portfolio-6366F1?style=for-the-badge&logoColor=white)](https://abdullahportfolio-beta.vercel.app)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/)
 [![Gmail](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:abdullahwaheed294@gmail.com)
-![Status](https://img.shields.io/badge/Status-Open_to_AI/ML_Internships-brightgreen?style=for-the-badge)
+
 
 </div>
 
@@ -117,10 +117,20 @@ Throughout my studies, I have focused on applying theoretical concepts to real-w
 
 Open to **AI/ML internships**, research collaborations, and computer vision problems worth solving.
 
-[![Portfolio](https://img.shields.io/badge/🌐_View_Full_Portfolio-6366F1?style=for-the-badge&logoColor=white)](https://abdullahhportfolio.lovable.app)
 
 <i>"Building intelligent systems that leave the notebook and reach real users — with accuracy, clarity and measurable impact."</i>
+
+
+
+Have a project idea or want to discuss an AI/ML collaboration? Send me an email and I'll get back to you.
+
+<p align="center">
+  <a href="https://mail.google.com/mail/?view=cm&fs=1&to=abdullahwaheed294@gmail.com&su=Project%20Discussion&body=Hi%20Muhammad%20Abdullah%2C%0A%0AI%20would%20like%20to%20discuss%20a%20potential%20project%20with%20you.%0A%0AProject%20Overview%3A%0A%0AProject%20Requirements%3A%0A%0ATimeline%3A%0A%0ABudget%20%28if%20applicable%29%3A%0A%0AThank%20you.">
+    <img src="https://img.shields.io/badge/📧_Discuss_a_Project-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Discuss a Project">
+  </a>
+</p>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8B5CF6,100:6366F1&height=100&section=footer" width="100%"/>
 
 </div>
+
