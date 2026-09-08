@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:8B5CF6&height=200&section=header&text=Muhammad%20Abdullah&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Artificial%20Intelligence%20Engineer&descAlignY=55&descSize=18" width="100%"/>
 
-<a href="https://abdullahhportfolio.lovable.app">
+<a href="https://abdullahportfolio-beta.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=800&color=8B5CF6&center=true&vCenter=true&width=600&lines=Computer+Vision+%7C+Deep+Learning+%7C+NLP;Building+AI+that+leaves+the+notebook;Real-time+Face+Recognition+%26+YOLO+Detection" alt="Typing SVG" />
 </a>
 
