@@ -33,7 +33,7 @@ Conducted AI/ML research and development in Urdu ASR, VAD, overlap detection, an
 ## 💼 Experience Timeline
 
 <table>
-<tr><td>🟢 <b>Jul 2026 — Present</b></td><td><b>AI Intern</b> — Sybrid Private Limited (A Lakson Group Company), Islamabad<br/>Production AI/ML systems, integrating AI into real business processes</td></tr>
+<tr><td>🟢 <b>Jul 2026 — Sep 2026</b></td><td><b>AI Intern</b> — Sybrid Private Limited (A Lakson Group Company), Islamabad<br/>Production AI/ML systems, integrating AI into real business processes</td></tr>
 <tr><td>🔵 <b>Jul 2025 — Sep 2025</b></td><td><b>AI Intern</b> — Software Productivity Strategists, Inc. (SPS), NUST Sector H-12<br/>Built & evaluated AI/ML models automating software productivity workflows</td></tr>
 <tr><td>🟣 <b>Jul 2025 — Sep 2025</b></td><td><b>ML Intern</b> — Digital Empowerment Network (Remote)<br/>Data pipelines, model training & evaluation for community-facing projects</td></tr>
 <tr><td>⚪ <b>2023 — Present</b></td><td><b>Personal & Open Source</b><br/>End-to-end AI apps, documented pipelines, reproduced published baselines</td></tr>
